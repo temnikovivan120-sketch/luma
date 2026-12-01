@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>LUMA — новый уровень контроля в игре</title>
+  <meta name="description" content="LUMA — премиальная платформа и каталог игровых продуктов: безопасность, регулярные обновления и запуск в один клик." />
+  <meta name="theme-color" content="#090A0F" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/img-hero.css" />
+  <link rel="stylesheet" href="assets/css/img-covers.css" />
+</head>
+<body>
+  <!-- ============ SVG SPRITE ============ -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="g-wing" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#FFFFFF" />
+        <stop offset=".55" stop-color="#E4F3FF" />
+        <stop offset="1" stop-color="#C9B8FF" />
+      </linearGradient>
+    </defs>
+    <symbol id="i-butterfly" viewBox="0 0 64 64">
+      <g class="bf-wings">
+        <path fill="url(#g-wing)" d="M30.6 29.5C27.5 21 20 12.5 11.5 10.2 6.2 8.8 3.2 12.4 4.6 17.8c1.7 6.6 9 11.8 17.9 12.8 3.1.3 5.9 0 8.1-1.1Z" />
+        <path fill="url(#g-wing)" d="M30.4 32.6c-5-.4-12.1 1.6-16 6.7-3 4-2.1 10.1 2.5 11.4 4.7 1.4 9.2-3.1 11.5-8.3 1.2-2.8 1.9-6.2 2-9.8Z" />
+        <g transform="translate(64 0) scale(-1 1)">
+          <path fill="url(#g-wing)" d="M30.6 29.5C27.5 21 20 12.5 11.5 10.2 6.2 8.8 3.2 12.4 4.6 17.8c1.7 6.6 9 11.8 17.9 12.8 3.1.3 5.9 0 8.1-1.1Z" />
+          <path fill="url(#g-wing)" d="M30.4 32.6c-5-.4-12.1 1.6-16 6.7-3 4-2.1 10.1 2.5 11.4 4.7 1.4 9.2-3.1 11.5-8.3 1.2-2.8 1.9-6.2 2-9.8Z" />
+        </g>
+        <g fill="none" stroke="#090A0F" stroke-opacity=".28" stroke-width=".7" stroke-linecap="round">
+          <path d="M30 29C24 22 16.5 16 9 13.2M30 29.6C23 27.6 15 25.4 7.6 20.4M30 33.4c-4.6 3.4-9.4 8.4-12.4 14.2" />
+          <path d="M34 29c6-7 13.5-13 21-15.8M34 29.6c7-2 15-4.2 22.4-9.2M34 33.4c4.6 3.4 9.4 8.4 12.4 14.2" />
+        </g>
+      </g>
+      <ellipse cx="32" cy="34.2" rx="1.45" ry="10.2" fill="#fff" />
+      <circle cx="32" cy="23.1" r="1.8" fill="#fff" />
+      <path d="M31.3 22c-1-4.5-2.9-7.8-5.7-9.6M32.7 22c1-4.5 2.9-7.8 5.7-9.6" fill="none" stroke="#fff" stroke-width="1" stroke-linecap="round" />
+    </symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8L12 2.8z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.2 4.2L19 7"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 4h2.2l2.2 11h10.4l2-8H7"/><circle cx="9.5" cy="19" r="1.4" fill="currentColor"/><circle cx="17" cy="19" r="1.4" fill="currentColor"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-telegram" viewBox="0 0 24 24"><path fill="currentColor" d="M21.4 4.2 2.9 11.3c-1.3.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.4l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.8-1.5-1.4zM9.6 14.4l8.6-5.4c.4-.3.8-.1.5.2l-7.1 6.4-.3 3.2-1.7-4.4z"/></symbol>
+    <symbol id="i-discord" viewBox="0 0 24 24"><path fill="currentColor" d="M19.3 5.4A16.6 16.6 0 0 0 15.2 4l-.5 1a15.4 15.4 0 0 0-5.4 0l-.5-1a16.6 16.6 0 0 0-4.1 1.4C2.1 9.3 1.4 13.1 1.7 16.9a16.7 16.7 0 0 0 5 2.6l1.1-1.7c-.6-.2-1.2-.5-1.7-.9l.4-.3a11.9 11.9 0 0 0 11 0l.4.3c-.5.4-1.1.7-1.7.9l1.1 1.7a16.6 16.6 0 0 0 5-2.6c.4-4.4-.7-8.2-3-11.5zM8.7 14.6c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><path fill="currentColor" d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.4-1.2.4-3.8.4-3.8s0-2.6-.4-3.8zM10 15V9l5.2 3L10 15z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 5h16v11H9l-5 4V5z"/><path d="M8 10.5h.01M12 10.5h.01M16 10.5h.01" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+    <!-- game glyphs (custom, not official logos) -->
+    <symbol id="g-all" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="2"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="2"/></g></symbol>
+    <symbol id="g-cs2" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="7"/><path d="M12 2.5v5M12 16.5v5M2.5 12h5M16.5 12h5"/></g><circle cx="12" cy="12" r="1.4" fill="currentColor"/></symbol>
+    <symbol id="g-rust" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M14.5 3.5l6 6-3 3-6-6z"/><path d="M11.5 9.5 4 17a2 2 0 0 0 3 3l7.5-7.5"/></g></symbol>
+    <symbol id="g-valorant" viewBox="0 0 24 24"><path fill="currentColor" d="M2.5 5.5l9.5 12h-4.6L2.5 11.3zM21.5 5.5v5.8l-3.7 4.6h-4.6z"/></symbol>
+    <symbol id="g-eft" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M8 3.5h8l3.5 4v13h-15v-13z"/><circle cx="12" cy="8.2" r="1.6"/><path d="M8 13h8M8 16.5h5" stroke-linecap="round"/></g></symbol>
+    <symbol id="g-apex" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 3 2.8 20h5l4.2-7.8 4.2 7.8h5z"/></symbol>
+    <symbol id="g-fortnite" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 2 5 13.5h5.5L9.5 22 19 9.8h-5.6z"/></symbol>
+    <symbol id="g-robrun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6.5c0-2 1.3-3 3-3s3 1 3 3"/><path d="M5.5 8.5h13l-1.3 11.5H6.8z"/><path d="M13.8 11.5c-.4-.6-1-.9-1.8-.9-1 0-1.8.6-1.8 1.4 0 1.9 3.8 1 3.8 2.9 0 .8-.8 1.5-1.9 1.5-.8 0-1.5-.4-1.9-1M12 9.6v1M12 16.4v1"/></g></symbol>
+  </svg>
+
+  <div class="noise" aria-hidden="true"></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="LUMA">
+        <span class="logo__mark"><svg><use href="#i-butterfly" /></svg></span>
+        <span class="logo__text">LUMA</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Главное меню">
+        <a href="#top" class="nav__link is-active" data-i18n="nav.home">Главная</a>
+        <a href="#catalog" class="nav__link" data-i18n="nav.catalog">Каталог игр</a>
+        <a href="#status" class="nav__link" data-i18n="nav.status">Статусы</a>
+        <a href="#faq" class="nav__link" data-i18n="nav.faq">FAQ</a>
+        <a href="#reviews" class="nav__link" data-i18n="nav.reviews">Отзывы</a>
+        <a href="#support" class="nav__link" data-i18n="nav.support">Поддержка</a>
+        <div class="nav__auth">
+          <button class="btn btn--ghost" data-auth="login" data-i18n="btn.login">Войти</button>
+          <button class="btn btn--primary" data-auth="register" data-i18n="btn.register">Регистрация</button>
+        </div>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang" role="group" aria-label="Language">
+          <span class="lang__thumb" aria-hidden="true"></span>
+          <button class="lang__btn is-active" data-lang="ru">RU</button>
+          <button class="lang__btn" data-lang="en">EN</button>
+        </div>
+        <button class="btn btn--ghost btn--sm hide-sm" data-auth="login" data-i18n="btn.login">Войти</button>
+        <button class="btn btn--primary btn--sm hide-sm" data-auth="register" data-i18n="btn.register">Регистрация</button>
+        <button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__grid"></div>
+        <div class="aurora aurora--1"></div>
+        <div class="aurora aurora--2"></div>
+        <div class="aurora aurora--3"></div>
+        <canvas class="hero__particles" id="particles"></canvas>
+      </div>
+
+      <div class="hero__stage">
+        <div class="hero__word" aria-hidden="true">LUMA</div>
+
+        <!-- launcher preview -->
+        <div class="launcher" aria-hidden="true">
+          <div class="launcher__bar">
+            <span class="launcher__dots"><i></i><i></i><i></i></span>
+            <span class="launcher__title"><svg><use href="#i-butterfly" /></svg>LUMA Launcher</span>
+            <span class="launcher__ver">v2.4</span>
+          </div>
+          <div class="launcher__body">
+            <aside class="launcher__side">
+              <span class="is-on"><svg><use href="#g-cs2" /></svg></span>
+              <span><svg><use href="#g-rust" /></svg></span>
+              <span><svg><use href="#g-eft" /></svg></span>
+              <span><svg><use href="#g-apex" /></svg></span>
+              <span><svg><use href="#g-valorant" /></svg></span>
+            </aside>
+            <div class="launcher__main">
+              <div class="launcher__product">
+                <div class="launcher__cover cover-cs2"></div>
+                <div>
+                  <b>Nebula · CS2</b>
+                  <small><i class="dot dot--green"></i><span data-i18n="status.safe">Безопасен</span></small>
+                </div>
+              </div>
+              <div class="launcher__rows">
+                <div><span data-i18n="launcher.sub">Подписка</span><b data-i18n="launcher.days">27 дней</b></div>
+                <div><span data-i18n="launcher.build">Сборка</span><b>#4182</b></div>
+                <div><span data-i18n="launcher.ping">Сервер</span><b>12 ms</b></div>
+              </div>
+              <div class="launcher__progress"><i></i></div>
+              <button class="launcher__play" tabindex="-1"><span data-i18n="launcher.play">Запустить</span><svg><use href="#i-arrow" /></svg></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- butterfly -->
+        <div class="fly" id="fly" aria-hidden="true">
+          <div class="fly__glow"></div>
+          <div class="fly__body">
+            <div class="fly__wing fly__wing--l luma-wing"></div>
+            <div class="fly__wing fly__wing--r luma-wing"></div>
+          </div>
+          <div class="fly__ring"></div>
+        </div>
+
+        <div class="hero__content">
+          <a href="#status" class="pill-note reveal">
+            <span class="pill-note__tag">NEW</span>
+            <span data-i18n="hero.note">Лаунчер LUMA 2.4 уже доступен</span>
+            <svg><use href="#i-arrow" /></svg>
+          </a>
+          <h1 class="hero__title reveal" data-i18n-html="hero.title">LUMA — новый уровень<br /><span class="grad-text">контроля в игре</span></h1>
+          <p class="hero__sub reveal" data-i18n="hero.sub">Собственная защита, обновления под каждый патч и запуск в один клик. Выберите продукт — остальное LUMA сделает сама.</p>
+          <div class="hero__btns reveal">
+            <a href="#catalog" class="btn btn--primary btn--lg btn--glow"><span data-i18n="hero.cta">Перейти в каталог</span><svg><use href="#i-arrow" /></svg></a>
+            <a href="#status" class="btn btn--glass btn--lg"><i class="dot dot--green dot--pulse"></i><span data-i18n="hero.cta2">Статусы продуктов</span></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="metrics">
+          <div class="metric reveal">
+            <div class="metric__icon"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 12h4l3-8 4 16 3-8h4"/></svg></div>
+            <div><b class="metric__val"><span data-count="99.9" data-decimals="1">99.9</span>%</b><span class="metric__label">Uptime</span></div>
+          </div>
+          <div class="metric reveal">
+            <div class="metric__icon"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20 11a8 8 0 1 0-2.3 5.7M20 5v6h-6"/></svg></div>
+            <div><b class="metric__val">24/7</b><span class="metric__label" data-i18n="metric.updates">Обновления</span></div>
+          </div>
+          <div class="metric reveal">
+            <div class="metric__icon"><svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.5 3.3-5.5 6.5-5.5s5.9 2 6.5 5.5M16 4.7a3.5 3.5 0 0 1 0 6.6M18.5 14.8c1.7.8 2.8 2.6 3 5.2"/></g></svg></div>
+            <div><b class="metric__val"><span data-count="15000" data-format="space">15 000</span>+</b><span class="metric__label" data-i18n="metric.users">пользователей</span></div>
+          </div>
+          <div class="metric reveal">
+            <div class="metric__icon"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M13 2 4.5 13.5H11L10 22l9.5-12.2H13z"/></svg></div>
+            <div><b class="metric__val" data-i18n="metric.instant">Мгновенная</b><span class="metric__label" data-i18n="metric.delivery">выдача ключа</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CATALOG ============ -->
+    <section class="section" id="catalog">
+      <div class="container">
+        <div class="section__head section__head--row">
+          <div>
+            <span class="eyebrow reveal" data-i18n="catalog.eyebrow">Каталог</span>
+            <h2 class="section__title reveal" data-i18n-html="catalog.title">Популярные <span class="grad-text">игры</span></h2>
+            <p class="section__desc reveal" data-i18n="catalog.desc">Приватные сборки для топовых игр. Статус каждого продукта обновляется в реальном времени.</p>
+          </div>
+          <label class="search reveal">
+            <svg><use href="#i-search" /></svg>
+            <input type="search" id="search" placeholder="Поиск продукта…" data-i18n-ph="catalog.search" autocomplete="off" />
+          </label>
+        </div>
+
+        <div class="filters reveal" id="filters" role="tablist" aria-label="Игры"></div>
+
+        <div class="grid" id="grid" aria-live="polite"></div>
+        <div class="empty" id="empty" hidden>
+          <svg><use href="#i-search" /></svg>
+          <p data-i18n="catalog.empty">Ничего не найдено. Попробуйте другой запрос.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STATUS ============ -->
+    <section class="section section--tight" id="status">
+      <div class="container">
+        <div class="section__head section__head--row">
+          <div>
+            <span class="eyebrow reveal" data-i18n="status.eyebrow">Мониторинг</span>
+            <h2 class="section__title reveal" data-i18n-html="status.title">Статусы <span class="grad-text">продуктов</span></h2>
+            <p class="section__desc reveal" data-i18n="status.desc">Прозрачный мониторинг работоспособности: данные обновляются автоматически.</p>
+          </div>
+          <div class="status-legend reveal">
+            <span><i class="dot dot--green"></i><span data-i18n="status.safe">Безопасен</span></span>
+            <span><i class="dot dot--yellow"></i><span data-i18n="status.updating">На обновлении</span></span>
+            <span class="status-legend__live"><i class="dot dot--green dot--pulse"></i><span data-i18n="status.live">Live</span> · <span id="statusClock">00:00:00</span></span>
+          </div>
+        </div>
+        <div class="status-table reveal" id="statusTable"></div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES ============ -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <span class="eyebrow reveal" data-i18n="features.eyebrow">Преимущества</span>
+          <h2 class="section__title reveal" data-i18n-html="features.title">Почему выбирают <span class="grad-text">LUMA</span></h2>
+          <p class="section__desc reveal" data-i18n="features.desc">Мы вкладываемся в каждую деталь — от архитектуры защиты до кнопки запуска.</p>
+        </div>
+
+        <div class="bento">
+          <article class="bento__card bento__card--a spot reveal">
+            <div class="bento__visual bento__visual--shield" aria-hidden="true">
+              <div class="orbit orbit--1"><i></i></div>
+              <div class="orbit orbit--2"><i></i></div>
+              <div class="orbit orbit--3"><i></i></div>
+              <div class="shield">
+                <svg viewBox="0 0 120 140"><defs><linearGradient id="g-shield" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="rgba(255,255,255,.22)"/><stop offset="1" stop-color="rgba(167,139,250,.06)"/></linearGradient></defs><path d="M60 6 110 24v40c0 34-22 58-50 70C32 122 10 98 10 64V24z" fill="url(#g-shield)" stroke="rgba(255,255,255,.35)" stroke-width="1.2"/></svg>
+                <svg class="shield__fly"><use href="#i-butterfly" /></svg>
+              </div>
+            </div>
+            <div class="bento__text">
+              <span class="bento__num">01</span>
+              <h3 data-i18n="f1.t">Скрытность и защита</h3>
+              <p data-i18n="f1.d">Собственная архитектура защиты, приватные сборки и шифрование на каждом этапе. Безопасность — наш главный приоритет.</p>
+            </div>
+          </article>
+
+          <article class="bento__card bento__card--b spot reveal">
+            <div class="bento__text">
+              <span class="bento__num">02</span>
+              <h3 data-i18n="f2.t">Мгновенные обновления</h3>
+              <p data-i18n="f2.d">Адаптируем продукты под каждый патч игры — обычно в течение часа после выхода обновления.</p>
+            </div>
+            <div class="patchlog" aria-hidden="true">
+              <div><i class="dot dot--green"></i><span>CS2 · patch 1.41.2</span><b>37 min</b></div>
+              <div><i class="dot dot--green"></i><span>Rust · wipe 12.2026</span><b>52 min</b></div>
+              <div><i class="dot dot--yellow"></i><span>Valorant · 11.07</span><b data-i18n="f2.now">в работе</b></div>
+            </div>
+          </article>
+
+          <article class="bento__card bento__card--c spot reveal">
+            <div class="bento__text">
+              <span class="bento__num">03</span>
+              <h3 data-i18n="f3.t">Минималистичный лаунчер</h3>
+              <p data-i18n="f3.d">Запуск в один клик без сложной настройки. Профили и настройки синхронизируются автоматически.</p>
+            </div>
+            <div class="oneclick" aria-hidden="true">
+              <div class="oneclick__btn"><svg><use href="#i-butterfly" /></svg><span data-i18n="launcher.play">Запустить</span></div>
+              <div class="oneclick__cursor"></div>
+            </div>
+          </article>
+
+          <article class="bento__card bento__card--d spot reveal">
+            <div class="bento__text">
+              <span class="bento__num">04</span>
+              <h3 data-i18n="f4.t">Поддержка 24/7</h3>
+              <p data-i18n="f4.d">Быстрая помощь в Telegram и Discord. Среднее время ответа — 3 минуты.</p>
+            </div>
+            <div class="support-mini" aria-hidden="true">
+              <span class="support-mini__ico support-mini__ico--tg"><svg><use href="#i-telegram" /></svg></span>
+              <span class="support-mini__ico support-mini__ico--dc"><svg><use href="#i-discord" /></svg></span>
+              <span class="support-mini__bubble"><i></i><i></i><i></i></span>
+            </div>
+          </article>
+
+          <article class="bento__card bento__card--e spot reveal">
+            <div class="bento__text">
+              <span class="bento__num">05</span>
+              <h3 data-i18n="f5.t">Прозрачный статус</h3>
+              <p data-i18n="f5.d">Мониторинг работоспособности в реальном времени — вы всегда знаете состояние продукта до покупки.</p>
+            </div>
+            <div class="uptime-mini" aria-hidden="true" id="uptimeMini"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="section section--tight" id="how">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <span class="eyebrow reveal" data-i18n="how.eyebrow">Как это работает</span>
+          <h2 class="section__title reveal" data-i18n-html="how.title">Три шага до <span class="grad-text">игры</span></h2>
+        </div>
+        <div class="steps">
+          <div class="steps__line" aria-hidden="true"><i></i></div>
+          <div class="step reveal">
+            <div class="step__num">01</div>
+            <div class="step__icon"><svg><use href="#g-all" /></svg></div>
+            <h3 data-i18n="how.s1">Выберите продукт</h3>
+            <p data-i18n="how.s1d">Найдите нужную игру в каталоге и проверьте актуальный статус.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step__num">02</div>
+            <div class="step__icon"><svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4.5"/><path d="M11.2 11.8 20 3M17 6l2.5 2.5M14.5 8.5l2 2"/></g></svg></div>
+            <h3 data-i18n="how.s2">Оплатите и получите ключ</h3>
+            <p data-i18n="how.s2d">Карты РФ, СБП или криптовалюта. Ключ приходит мгновенно.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step__num">03</div>
+            <div class="step__icon"><svg><use href="#i-butterfly" /></svg></div>
+            <h3 data-i18n="how.s3">Запустите лаунчер LUMA</h3>
+            <p data-i18n="how.s3d">Войдите в аккаунт, нажмите «Запустить» — и вы в игре.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ REVIEWS ============ -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section__head section__head--row">
+          <div>
+            <span class="eyebrow reveal" data-i18n="reviews.eyebrow">Отзывы</span>
+            <h2 class="section__title reveal" data-i18n-html="reviews.title">Нам <span class="grad-text">доверяют</span></h2>
+            <p class="section__desc reveal" data-i18n="reviews.desc">Реальные отзывы покупателей после оформления заказа.</p>
+          </div>
+          <div class="rating-sum reveal">
+            <b>4.9</b>
+            <div>
+              <span class="stars stars--lg"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+              <small data-i18n="reviews.based">на основе 3 248 отзывов</small>
+            </div>
+          </div>
+        </div>
+        <div class="reviews" id="reviewsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section section--tight" id="faq">
+      <div class="container faq-wrap">
+        <div class="section__head">
+          <span class="eyebrow reveal">FAQ</span>
+          <h2 class="section__title reveal" data-i18n-html="faq.title">Частые <span class="grad-text">вопросы</span></h2>
+          <p class="section__desc reveal" data-i18n="faq.desc">Не нашли ответ? Напишите нам — поддержка работает круглосуточно.</p>
+          <a href="#support" class="btn btn--glass reveal"><svg><use href="#i-chat" /></svg><span data-i18n="faq.ask">Задать вопрос</span></a>
+        </div>
+        <div class="faq" id="faqList"></div>
+      </div>
+    </section>
+
+    <!-- ============ SUPPORT CTA ============ -->
+    <section class="section section--tight" id="support">
+      <div class="container">
+        <div class="cta reveal">
+          <div class="cta__glow" aria-hidden="true"></div>
+          <svg class="cta__fly" aria-hidden="true"><use href="#i-butterfly" /></svg>
+          <div class="cta__text">
+            <span class="eyebrow" data-i18n="support.eyebrow">Поддержка 24/7</span>
+            <h2 class="section__title" data-i18n-html="support.title">Остались <span class="grad-text">вопросы?</span></h2>
+            <p class="section__desc" data-i18n="support.desc">Команда LUMA на связи круглосуточно. Поможем с выбором, оплатой и запуском.</p>
+          </div>
+          <div class="cta__btns">
+            <a href="#" class="btn btn--primary btn--lg btn--glow"><svg><use href="#i-telegram" /></svg>Telegram</a>
+            <a href="#" class="btn btn--glass btn--lg"><svg><use href="#i-discord" /></svg>Discord</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#top" class="logo">
+            <span class="logo__mark"><svg><use href="#i-butterfly" /></svg></span>
+            <span class="logo__text">LUMA</span>
+          </a>
+          <p data-i18n="footer.slogan">Свет в каждой детали. Премиальная платформа игровых продуктов.</p>
+          <div class="socials">
+            <a href="#" aria-label="Telegram"><svg><use href="#i-telegram" /></svg></a>
+            <a href="#" aria-label="Discord"><svg><use href="#i-discord" /></svg></a>
+            <a href="#" aria-label="YouTube"><svg><use href="#i-youtube" /></svg></a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4 data-i18n="footer.catalog">Каталог</h4>
+          <a href="#catalog" data-filter-link="cs2">CS2</a>
+          <a href="#catalog" data-filter-link="rust">Rust</a>
+          <a href="#catalog" data-filter-link="valorant">Valorant</a>
+          <a href="#catalog" data-filter-link="eft">Escape from Tarkov</a>
+          <a href="#catalog" data-filter-link="apex">Apex Legends</a>
+          <a href="#catalog" data-filter-link="fortnite">Fortnite</a>
+        </div>
+        <div class="footer__col">
+          <h4 data-i18n="footer.info">Информация</h4>
+          <a href="#" data-i18n="footer.offer">Оферта</a>
+          <a href="#" data-i18n="footer.privacy">Политика конфиденциальности</a>
+          <a href="#" data-i18n="footer.guarantee">Гарантии</a>
+          <a href="#status" data-i18n="nav.status">Статусы</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <div class="footer__col">
+          <h4 data-i18n="footer.social">Соцсети</h4>
+          <a href="#"><svg><use href="#i-telegram" /></svg>Telegram</a>
+          <a href="#"><svg><use href="#i-discord" /></svg>Discord</a>
+          <a href="#"><svg><use href="#i-youtube" /></svg>YouTube</a>
+        </div>
+      </div>
+
+      <div class="footer__pay">
+        <span class="footer__pay-label" data-i18n="footer.pay">Способы оплаты</span>
+        <div class="pay">
+          <span class="pay__item" title="Карты РФ">
+            <svg viewBox="0 0 32 22"><rect x=".75" y=".75" width="30.5" height="20.5" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="4" y="5" width="7" height="5" rx="1.2" fill="currentColor" opacity=".8"/><path d="M4 15h10M17 15h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            <span data-i18n="pay.cards">Карты РФ</span>
+          </span>
+          <span class="pay__item pay__item--mir">
+            <b>МИР</b>
+          </span>
+          <span class="pay__item" title="СБП">
+            <svg viewBox="0 0 24 24"><path d="M3 5l4.5 3v8L3 19z" fill="#5B57A2"/><path d="M7.5 8 12 5.2v13.6L7.5 16z" fill="#D90751"/><path d="M12 5.2 21 5l-4.5 3H12z" fill="#FAB718"/><path d="M12 18.8 21 19l-4.5-3H12z" fill="#ED6F26"/><path d="M12 10.5h4.5L12 13.5z" fill="#63B22F"/><path d="M16.5 8 21 5v14l-4.5-3z" fill="#1487C9"/></svg>
+            <span>СБП</span>
+          </span>
+          <span class="pay__item" title="USDT">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#26A17B"/><path fill="#fff" d="M13.2 10.4V8.9h3.4V6.6H7.4v2.3h3.4v1.5c-2.8.1-4.9.7-4.9 1.4s2.1 1.3 4.9 1.4v4.9h2.4v-4.9c2.8-.1 4.9-.7 4.9-1.4s-2.1-1.3-4.9-1.4zm0 2.3v0c-.1 0-.5 0-1.2 0-.6 0-1 0-1.2 0-2.4-.1-4.2-.5-4.2-1s1.8-.9 4.2-1v1.6h2.4V10.7c2.4.1 4.2.5 4.2 1s-1.8.9-4.2 1z"/></svg>
+            <span>USDT</span>
+          </span>
+          <span class="pay__item" title="Crypto">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#F7931A"/><path fill="#fff" d="M15.8 10.6c.2-1.4-.9-2.2-2.4-2.7l.5-2-1.2-.3-.5 1.9-1-.2.5-1.9-1.2-.3-.5 2-.8-.2-1.7-.4-.3 1.3s.9.2.9.2c.5.1.6.5.6.7l-1.4 5.4c-.1.2-.2.4-.6.3l-.9-.2-.6 1.4 1.6.4.9.2-.5 2 1.2.3.5-2 1 .2-.5 2 1.2.3.5-2c2.1.4 3.6.2 4.3-1.7.5-1.5 0-2.4-1.1-3 .8-.2 1.4-.7 1.5-1.8zm-2.8 3.9c-.4 1.5-2.9.7-3.7.5l.7-2.7c.8.2 3.4.6 3 2.2zm.4-4c-.3 1.4-2.4.7-3.1.5l.6-2.4c.7.2 2.9.5 2.5 1.9z"/></svg>
+            <span>Crypto</span>
+          </span>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2026 LUMA. <span data-i18n="footer.rights">Все права защищены.</span></span>
+        <span class="footer__made"><i class="dot dot--green dot--pulse"></i><span data-i18n="footer.ok">Все системы работают</span></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- floating support -->
+  <a href="#support" class="chat-fab" aria-label="Support"><svg><use href="#i-chat" /></svg></a>
+
+  <!-- ============ PRODUCT MODAL ============ -->
+  <div class="modal" id="productModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__dialog modal__dialog--product" role="dialog" aria-modal="true" aria-labelledby="pmTitle">
+      <button class="modal__close" data-close aria-label="Закрыть"><svg><use href="#i-close" /></svg></button>
+      <div class="pm" id="pmContent"></div>
+    </div>
+  </div>
+
+  <!-- ============ AUTH MODAL ============ -->
+  <div class="modal" id="authModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__dialog modal__dialog--auth" role="dialog" aria-modal="true">
+      <button class="modal__close" data-close aria-label="Закрыть"><svg><use href="#i-close" /></svg></button>
+      <div class="auth">
+        <div class="auth__logo"><svg><use href="#i-butterfly" /></svg></div>
+        <div class="tabs" id="authTabs">
+          <span class="tabs__thumb"></span>
+          <button class="tabs__btn is-active" data-tab="login" data-i18n="btn.login">Войти</button>
+          <button class="tabs__btn" data-tab="register" data-i18n="btn.register">Регистрация</button>
+        </div>
+        <form class="auth__form" id="authForm" novalidate>
+          <label class="field field--reg"><span data-i18n="auth.nick">Никнейм</span><input type="text" placeholder="luma_player" /></label>
+          <label class="field"><span>Email</span><input type="email" placeholder="you@mail.com" required /></label>
+          <label class="field"><span data-i18n="auth.pass">Пароль</span><input type="password" placeholder="••••••••" required /></label>
+          <button class="btn btn--primary btn--lg btn--block" type="submit"><span id="authSubmit" data-i18n="btn.login">Войти</span></button>
+          <p class="auth__hint" data-i18n="auth.hint">Демо-форма: данные никуда не отправляются.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
