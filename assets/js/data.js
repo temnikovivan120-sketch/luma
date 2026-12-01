@@ -87,6 +87,9 @@ window.LUMA = {
     ru: {
       "nav.home": "Главная", "nav.catalog": "Каталог игр", "nav.status": "Статусы", "nav.faq": "FAQ", "nav.reviews": "Отзывы", "nav.support": "Поддержка",
       "btn.login": "Войти", "btn.register": "Регистрация",
+      "nav.products": "Продукция", "btn.auth": "Авторизация",
+      "hero.lead": "Приватное игровое ПО нового поколения. Незаметная архитектура, мгновенные обновления и полный контроль в каждом матче.",
+      "hero.catalog": "Каталог", "hero.contacts": "Контакты",
       "hero.note": "Лаунчер LUMA 2.4 уже доступен",
       "hero.title": "LUMA — новый уровень<br /><span class=\"grad-text\">контроля в игре</span>",
       "hero.sub": "Собственная защита, обновления под каждый патч и запуск в один клик. Выберите продукт — остальное LUMA сделает сама.",
@@ -127,6 +130,9 @@ window.LUMA = {
     en: {
       "nav.home": "Home", "nav.catalog": "Game catalog", "nav.status": "Status", "nav.faq": "FAQ", "nav.reviews": "Reviews", "nav.support": "Support",
       "btn.login": "Sign in", "btn.register": "Sign up",
+      "nav.products": "Products", "btn.auth": "Sign in",
+      "hero.lead": "Next-generation private gaming software. Low-profile architecture, instant updates and full control in every match.",
+      "hero.catalog": "Catalog", "hero.contacts": "Contacts",
       "hero.note": "LUMA Launcher 2.4 is out",
       "hero.title": "LUMA — a new level<br /><span class=\"grad-text\">of in-game control</span>",
       "hero.sub": "In-house protection, updates for every patch and one-click launch. Pick a product — LUMA handles the rest.",
