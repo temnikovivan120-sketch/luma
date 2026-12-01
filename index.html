@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>LUMA — новый уровень контроля в игре</title>
+  <title>LUMA — приватное игровое ПО нового поколения</title>
   <meta name="description" content="LUMA — премиальная платформа и каталог игровых продуктов: безопасность, регулярные обновления и запуск в один клик." />
-  <meta name="theme-color" content="#090A0F" />
+  <meta name="theme-color" content="#07080C" />
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -17,29 +17,20 @@
 <body>
   <!-- ============ SVG SPRITE ============ -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <defs>
-      <linearGradient id="g-wing" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0" stop-color="#FFFFFF" />
-        <stop offset=".55" stop-color="#E4F3FF" />
-        <stop offset="1" stop-color="#C9B8FF" />
-      </linearGradient>
-    </defs>
     <symbol id="i-butterfly" viewBox="0 0 64 64">
-      <g class="bf-wings">
-        <path fill="url(#g-wing)" d="M30.6 29.5C27.5 21 20 12.5 11.5 10.2 6.2 8.8 3.2 12.4 4.6 17.8c1.7 6.6 9 11.8 17.9 12.8 3.1.3 5.9 0 8.1-1.1Z" />
-        <path fill="url(#g-wing)" d="M30.4 32.6c-5-.4-12.1 1.6-16 6.7-3 4-2.1 10.1 2.5 11.4 4.7 1.4 9.2-3.1 11.5-8.3 1.2-2.8 1.9-6.2 2-9.8Z" />
-        <g transform="translate(64 0) scale(-1 1)">
-          <path fill="url(#g-wing)" d="M30.6 29.5C27.5 21 20 12.5 11.5 10.2 6.2 8.8 3.2 12.4 4.6 17.8c1.7 6.6 9 11.8 17.9 12.8 3.1.3 5.9 0 8.1-1.1Z" />
-          <path fill="url(#g-wing)" d="M30.4 32.6c-5-.4-12.1 1.6-16 6.7-3 4-2.1 10.1 2.5 11.4 4.7 1.4 9.2-3.1 11.5-8.3 1.2-2.8 1.9-6.2 2-9.8Z" />
-        </g>
-        <g fill="none" stroke="#090A0F" stroke-opacity=".28" stroke-width=".7" stroke-linecap="round">
-          <path d="M30 29C24 22 16.5 16 9 13.2M30 29.6C23 27.6 15 25.4 7.6 20.4M30 33.4c-4.6 3.4-9.4 8.4-12.4 14.2" />
-          <path d="M34 29c6-7 13.5-13 21-15.8M34 29.6c7-2 15-4.2 22.4-9.2M34 33.4c4.6 3.4 9.4 8.4 12.4 14.2" />
-        </g>
+      <g fill="#fff">
+        <path d="M30.2 29.2 6.5 9.5 4.8 24.5Z" />
+        <path d="M30.2 29.2 4.8 24.5 15.5 31.2Z" fill-opacity=".56" />
+        <path d="M30.2 32.8 14.2 34.6 16.8 51.5Z" fill-opacity=".82" />
+        <path d="M30.2 32.8 16.8 51.5 25.2 45.8Z" fill-opacity=".42" />
+        <path d="M33.8 29.2 57.5 9.5 59.2 24.5Z" />
+        <path d="M33.8 29.2 59.2 24.5 48.5 31.2Z" fill-opacity=".56" />
+        <path d="M33.8 32.8 49.8 34.6 47.2 51.5Z" fill-opacity=".82" />
+        <path d="M33.8 32.8 47.2 51.5 38.8 45.8Z" fill-opacity=".42" />
+        <rect x="31.1" y="22.6" width="1.8" height="24" rx=".9" />
+        <circle cx="32" cy="20.3" r="1.55" />
       </g>
-      <ellipse cx="32" cy="34.2" rx="1.45" ry="10.2" fill="#fff" />
-      <circle cx="32" cy="23.1" r="1.8" fill="#fff" />
-      <path d="M31.3 22c-1-4.5-2.9-7.8-5.7-9.6M32.7 22c1-4.5 2.9-7.8 5.7-9.6" fill="none" stroke="#fff" stroke-width="1" stroke-linecap="round" />
+      <path d="M31.3 19.3 27.6 12.4M32.7 19.3l3.7-6.9" fill="none" stroke="#fff" stroke-width="1.2" stroke-linecap="round" />
     </symbol>
     <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8L12 2.8z"/></symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
@@ -63,11 +54,9 @@
     <symbol id="g-robrun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6.5c0-2 1.3-3 3-3s3 1 3 3"/><path d="M5.5 8.5h13l-1.3 11.5H6.8z"/><path d="M13.8 11.5c-.4-.6-1-.9-1.8-.9-1 0-1.8.6-1.8 1.4 0 1.9 3.8 1 3.8 2.9 0 .8-.8 1.5-1.9 1.5-.8 0-1.5-.4-1.9-1M12 9.6v1M12 16.4v1"/></g></symbol>
   </svg>
 
-  <div class="noise" aria-hidden="true"></div>
-
   <!-- ============ HEADER ============ -->
   <header class="header" id="header">
-    <div class="container header__inner">
+    <div class="header__inner">
       <a href="#top" class="logo" aria-label="LUMA">
         <span class="logo__mark"><svg><use href="#i-butterfly" /></svg></span>
         <span class="logo__text">LUMA</span>
@@ -75,25 +64,20 @@
 
       <nav class="nav" id="nav" aria-label="Главное меню">
         <a href="#top" class="nav__link is-active" data-i18n="nav.home">Главная</a>
-        <a href="#catalog" class="nav__link" data-i18n="nav.catalog">Каталог игр</a>
+        <a href="#catalog" class="nav__link" data-i18n="nav.products">Продукция</a>
         <a href="#status" class="nav__link" data-i18n="nav.status">Статусы</a>
         <a href="#faq" class="nav__link" data-i18n="nav.faq">FAQ</a>
-        <a href="#reviews" class="nav__link" data-i18n="nav.reviews">Отзывы</a>
         <a href="#support" class="nav__link" data-i18n="nav.support">Поддержка</a>
-        <div class="nav__auth">
-          <button class="btn btn--ghost" data-auth="login" data-i18n="btn.login">Войти</button>
-          <button class="btn btn--primary" data-auth="register" data-i18n="btn.register">Регистрация</button>
-        </div>
+        <button class="auth-btn nav__auth" data-auth="login" data-i18n="btn.auth">Авторизация</button>
       </nav>
 
       <div class="header__actions">
         <div class="lang" role="group" aria-label="Language">
-          <span class="lang__thumb" aria-hidden="true"></span>
           <button class="lang__btn is-active" data-lang="ru">RU</button>
+          <span class="lang__sep" aria-hidden="true">/</span>
           <button class="lang__btn" data-lang="en">EN</button>
         </div>
-        <button class="btn btn--ghost btn--sm hide-sm" data-auth="login" data-i18n="btn.login">Войти</button>
-        <button class="btn btn--primary btn--sm hide-sm" data-auth="register" data-i18n="btn.register">Регистрация</button>
+        <button class="auth-btn hide-sm" data-auth="login" data-i18n="btn.auth">Авторизация</button>
         <button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span></button>
       </div>
     </div>
@@ -101,95 +85,26 @@
 
   <main id="top">
     <!-- ============ HERO ============ -->
-    <section class="hero">
-      <div class="hero__bg" aria-hidden="true">
-        <div class="hero__grid"></div>
-        <div class="aurora aurora--1"></div>
-        <div class="aurora aurora--2"></div>
-        <div class="aurora aurora--3"></div>
-        <canvas class="hero__particles" id="particles"></canvas>
-      </div>
+    <section class="hero" aria-label="LUMA">
+      <div class="hero__fog" aria-hidden="true"></div>
 
-      <div class="hero__stage">
-        <div class="hero__word" aria-hidden="true">LUMA</div>
+      <h1 class="hero__word">
+        <span class="sr-only">LUMA</span>
+        <svg viewBox="78.0 -1760.0 4320.88 1776.0" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M78 0V-1760H430V-300H792V0ZM1339.96 16Q1119.96 16 1015.96 -107.5Q911.96 -231 911.96 -471V-1760H1253.96V-485Q1253.96 -441 1258.96 -400.5Q1263.96 -360 1281.96 -334.0Q1299.96 -308 1339.96 -308Q1380.96 -308 1398.96 -333.5Q1416.96 -359 1421.46 -400.0Q1425.96 -441 1425.96 -485V-1760H1767.96V-471Q1767.96 -231 1663.96 -107.5Q1559.96 16 1339.96 16ZM1943.92 0V-1760H2479.92L2627.92 -687L2774.92 -1760H3315.92V0H2993.92V-1268L2791.92 0H2475.92L2261.92 -1268V0ZM3464.88 0 3634.88 -1760H4231.88L4398.88 0H4065.88L4040.88 -284H3828.88L3806.88 0ZM3853.88 -565H4013.88L3936.88 -1460H3920.88Z" /></svg>
+      </h1>
 
-        <!-- launcher preview -->
-        <div class="launcher" aria-hidden="true">
-          <div class="launcher__bar">
-            <span class="launcher__dots"><i></i><i></i><i></i></span>
-            <span class="launcher__title"><svg><use href="#i-butterfly" /></svg>LUMA Launcher</span>
-            <span class="launcher__ver">v2.4</span>
-          </div>
-          <div class="launcher__body">
-            <aside class="launcher__side">
-              <span class="is-on"><svg><use href="#g-cs2" /></svg></span>
-              <span><svg><use href="#g-rust" /></svg></span>
-              <span><svg><use href="#g-eft" /></svg></span>
-              <span><svg><use href="#g-apex" /></svg></span>
-              <span><svg><use href="#g-valorant" /></svg></span>
-            </aside>
-            <div class="launcher__main">
-              <div class="launcher__product">
-                <div class="launcher__cover cover-cs2"></div>
-                <div>
-                  <b>Nebula · CS2</b>
-                  <small><i class="dot dot--green"></i><span data-i18n="status.safe">Безопасен</span></small>
-                </div>
-              </div>
-              <div class="launcher__rows">
-                <div><span data-i18n="launcher.sub">Подписка</span><b data-i18n="launcher.days">27 дней</b></div>
-                <div><span data-i18n="launcher.build">Сборка</span><b>#4182</b></div>
-                <div><span data-i18n="launcher.ping">Сервер</span><b>12 ms</b></div>
-              </div>
-              <div class="launcher__progress"><i></i></div>
-              <button class="launcher__play" tabindex="-1"><span data-i18n="launcher.play">Запустить</span><svg><use href="#i-arrow" /></svg></button>
-            </div>
-          </div>
-        </div>
-
-        <!-- butterfly -->
-        <div class="fly" id="fly" aria-hidden="true">
-          <div class="fly__glow"></div>
-          <div class="fly__body">
-            <div class="fly__wing fly__wing--l luma-wing"></div>
-            <div class="fly__wing fly__wing--r luma-wing"></div>
-          </div>
-          <div class="fly__ring"></div>
-        </div>
-
-        <div class="hero__content">
-          <a href="#status" class="pill-note reveal">
-            <span class="pill-note__tag">NEW</span>
-            <span data-i18n="hero.note">Лаунчер LUMA 2.4 уже доступен</span>
-            <svg><use href="#i-arrow" /></svg>
-          </a>
-          <h1 class="hero__title reveal" data-i18n-html="hero.title">LUMA — новый уровень<br /><span class="grad-text">контроля в игре</span></h1>
-          <p class="hero__sub reveal" data-i18n="hero.sub">Собственная защита, обновления под каждый патч и запуск в один клик. Выберите продукт — остальное LUMA сделает сама.</p>
-          <div class="hero__btns reveal">
-            <a href="#catalog" class="btn btn--primary btn--lg btn--glow"><span data-i18n="hero.cta">Перейти в каталог</span><svg><use href="#i-arrow" /></svg></a>
-            <a href="#status" class="btn btn--glass btn--lg"><i class="dot dot--green dot--pulse"></i><span data-i18n="hero.cta2">Статусы продуктов</span></a>
-          </div>
+      <div class="fly" id="fly" aria-hidden="true">
+        <div class="fly__body">
+          <div class="fly__wing fly__wing--l luma-wing"></div>
+          <div class="fly__wing fly__wing--r luma-wing"></div>
         </div>
       </div>
 
-      <div class="container">
-        <div class="metrics">
-          <div class="metric reveal">
-            <div class="metric__icon"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 12h4l3-8 4 16 3-8h4"/></svg></div>
-            <div><b class="metric__val"><span data-count="99.9" data-decimals="1">99.9</span>%</b><span class="metric__label">Uptime</span></div>
-          </div>
-          <div class="metric reveal">
-            <div class="metric__icon"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20 11a8 8 0 1 0-2.3 5.7M20 5v6h-6"/></svg></div>
-            <div><b class="metric__val">24/7</b><span class="metric__label" data-i18n="metric.updates">Обновления</span></div>
-          </div>
-          <div class="metric reveal">
-            <div class="metric__icon"><svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.5 3.3-5.5 6.5-5.5s5.9 2 6.5 5.5M16 4.7a3.5 3.5 0 0 1 0 6.6M18.5 14.8c1.7.8 2.8 2.6 3 5.2"/></g></svg></div>
-            <div><b class="metric__val"><span data-count="15000" data-format="space">15 000</span>+</b><span class="metric__label" data-i18n="metric.users">пользователей</span></div>
-          </div>
-          <div class="metric reveal">
-            <div class="metric__icon"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M13 2 4.5 13.5H11L10 22l9.5-12.2H13z"/></svg></div>
-            <div><b class="metric__val" data-i18n="metric.instant">Мгновенная</b><span class="metric__label" data-i18n="metric.delivery">выдача ключа</span></div>
-          </div>
+      <div class="hero__bottom">
+        <p class="hero__lead" data-i18n="hero.lead">Приватное игровое ПО нового поколения. Незаметная архитектура, мгновенные обновления и&nbsp;полный контроль в&nbsp;каждом матче.</p>
+        <div class="hero__actions">
+          <a href="#catalog" class="pill pill--light" data-i18n="hero.catalog">Каталог</a>
+          <a href="#support" class="pill pill--dark" data-i18n="hero.contacts">Контакты</a>
         </div>
       </div>
     </section>
