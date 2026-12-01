@@ -35,7 +35,7 @@
     $$("[data-i18n-ph]").forEach((el) => (el.placeholder = t(el.dataset.i18nPh)));
     $$(".lang__btn").forEach((b) => b.classList.toggle("is-active", b.dataset.lang === state.lang));
     $(".lang").dataset.active = state.lang;
-    document.title = state.lang === "ru" ? "LUMA — новый уровень контроля в игре" : "LUMA — a new level of in-game control";
+    document.title = state.lang === "ru" ? "LUMA — приватное игровое ПО нового поколения" : "LUMA — next-generation private gaming software";
     renderFilters();
     renderGrid();
     renderStatus();
@@ -54,7 +54,10 @@
 
   /* ---------------- header ---------------- */
   const header = $("#header");
-  const onScroll = () => header.classList.toggle("is-scrolled", window.scrollY > 10);
+  const onScroll = () => {
+    header.classList.toggle("is-scrolled", window.scrollY > 10);
+    document.body.classList.toggle("is-past-hero", window.scrollY > window.innerHeight * 0.75);
+  };
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
 
@@ -430,8 +433,8 @@
     window.addEventListener("pointermove", (e) => {
       const x = e.clientX / window.innerWidth - 0.5;
       const y = e.clientY / window.innerHeight - 0.5;
-      flyBody.style.setProperty("--ry", `${x * 14}deg`);
-      flyBody.style.setProperty("--rx", `${-y * 10}deg`);
+      flyBody.style.setProperty("--ry", `${x * 7}deg`);
+      flyBody.style.setProperty("--rx", `${-y * 5}deg`);
     });
   }
   // gently fold wings on scroll
